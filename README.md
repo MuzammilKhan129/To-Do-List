@@ -21,11 +21,6 @@ It allows you to add, complete, and delete tasks — with data saved in **localS
 
 ---
 
-## 📸 Screenshot
-(Add a screenshot of your To-Do App here)
-
----
-
 ## 💡 How It Works
 1. Enter a task in the input field and click **Add**.  
 2. Check the box ✅ to mark as completed (adds a strikethrough).  
